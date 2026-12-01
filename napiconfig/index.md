@@ -5,6 +5,12 @@ sidebar_label: NapiConfig
 
 # NapiConfig
 
+:::tip
+Полное описание NapiConfig с установкой, возможностями и скриншотами находится на GitHub:
+
+**[github.com/lab240/napiconfig](https://github.com/lab240/napiconfig)**
+:::
+
 **NapiConfig** — веб-интерфейс для настройки и мониторинга устройства: датчики и графики, сеть,
 шлюзы Modbus RTU → Modbus TCP и SNMP v2c → SNMP v3, службы и логи, веб-терминал.
 
@@ -20,9 +26,3 @@ NapiConfig больше не привязан только к NapiLinux. Он с
 [NapiConfig: первый запуск](/docs/enable-web).
 
 ![Интерфейс NapiConfig](img-0.2.1/main-0.2.1-2.jpg)
-
-## Описание и установка
-
-Полное описание NapiConfig с установкой, возможностями и скриншотами находится на GitHub:
-
-**[github.com/lab240/napiconfig](https://github.com/lab240/napiconfig)**
